@@ -1,0 +1,114 @@
+[
+  {
+    "id": 1001,
+    "title": "Node.js",
+    "description": "Backend Development",
+    "price": 499,
+    "createdBy": "admin_1"
+  },
+  {
+    "id": 1002,
+    "title": "React JS and React Native",
+    "description": "Backend Development with Express and APIs and Bun",
+    "price": 799,
+    "createdBy": "admin_2"
+  },
+  {
+    "id": 1003,
+    "title": "MongoDB",
+    "description": "Database Management with MongoDB and Mongoose",
+    "price": 399,
+    "createdBy": "admin_3"
+  },
+  {
+    "id": 1004,
+    "title": "Python Programming",
+    "description": "Learn Python fundamentals, OOP, and ",
+    "price": 5999,
+    "createdBy": "admin_1"
+  },
+  {
+    "id": 1005,
+    "title": "Full Stack Development",
+    "description": "Complete MERN stack application development",
+    "price": 999,
+    "createdBy": "admin_2"
+  },
+  {
+    "id": 1007,
+    "title": "Datastrucyures and algorithms",
+    "description": "Backend Development",
+    "price": 1499,
+    "createdBy": "admin_2"
+  },
+  {
+    "id": 1008,
+    "title": "DBMS",
+    "description": "SCHEMAS AND RELATIONS",
+    "price": 1000,
+    "createdBy": "admin_1"
+  },
+  {
+    "id": 1009,
+    "title": "DBMS",
+    "description": "SCHEMAS AND RELATIONS",
+    "price": 999,
+    "createdBy": "admin_1"
+  },
+  {
+    "id": 1010,
+    "title": "ART",
+    "description": "ART",
+    "price": 100,
+    "createdBy": "admin_1"
+  },
+  {
+    "id": 1011,
+    "title": "SCIENCE",
+    "description": "SCIENCE",
+    "price": 456,
+    "createdBy": "admin_1"
+  },
+  {
+    "id": 1012,
+    "title": "FUNCTIONAL PROGRAMMING",
+    "description": "FUNCTIONAL PROGRAMMING",
+    "price": 3456,
+    "createdBy": "admin_1"
+  },
+  {
+    "id": 1013,
+    "title": "AI & ML",
+    "description": "AI & ML",
+    "price": 150,
+    "createdBy": "admin_1"
+  },
+  {
+    "id": 1014,
+    "title": "POLITICS",
+    "description": "POLITICS",
+    "price": 567,
+    "createdBy": "admin_1"
+  },
+  {
+    "id": 1015,
+    "title": "Datastrucyures and algorithms",
+    "description": "Backend Development",
+    "price": 1499,
+    "createdBy": "admin_2"
+  },
+  {
+    "id": 1016,
+    "title": "Node123.js",
+    "description": "Backend Development",
+    "price": 499,
+    "createdBy": "admin_1"
+  },
+  {
+    "id": 1017,
+    "title": "Basket 123",
+    "description": "Basket 123",
+    "price": 789,
+    "createdBy": "admin_1"
+  }
+]

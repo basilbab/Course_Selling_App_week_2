@@ -1,0 +1,243 @@
+[
+  {
+    "id": "user_1",
+    "username": "u1",
+    "password": "u1",
+    "role": "user",
+    "wallet": 2804,
+    "purchasedCourses": [
+      {
+        "course_id": "1001"
+      },
+      {
+        "course_id": "1002"
+      },
+      {
+        "course_id": "1003"
+      },
+      {
+        "course_id": "1004"
+      },
+      {
+        "course_id": "1005"
+      }
+    ],
+    "token": "0.919927046926793"
+  },
+  {
+    "id": "user_2",
+    "username": "u2",
+    "password": "u2",
+    "role": "user",
+    "wallet": 8402,
+    "purchasedCourses": [
+      {
+        "course_id": "1002"
+      },
+      {
+        "course_id": "1001"
+      }
+    ],
+    "token": "0.6782692282777125"
+  },
+  {
+    "id": "user_3",
+    "username": "u3",
+    "password": "u3",
+    "role": "user",
+    "wallet": 4903,
+    "purchasedCourses": [
+      {
+        "course_id": "1001"
+      },
+      {
+        "course_id": "1002"
+      },
+      {
+        "course_id": "1003"
+      }
+    ],
+    "token": "0.9165286747536778"
+  },
+  {
+    "id": "admin_1",
+    "username": "a1",
+    "password": "a1",
+    "role": "admin",
+    "wallet": 0,
+    "purchasedCourses": [],
+    "token": "0.18087824670390285"
+  },
+  {
+    "id": "admin_2",
+    "username": "a2",
+    "password": "a2",
+    "role": "admin",
+    "wallet": 0,
+    "purchasedCourses": [],
+    "token": "0.04062177107250575"
+  },
+  {
+    "id": "admin_3",
+    "username": "a3",
+    "password": "a3",
+    "role": "admin",
+    "wallet": 0,
+    "purchasedCourses": [],
+    "token": "0.8299330793840378"
+  },
+  {
+    "id": "user_4",
+    "username": "u4",
+    "password": "u4",
+    "role": "user",
+    "wallet": 1003,
+    "purchasedCourses": [
+      {
+        "course_id": "1001"
+      },
+      {
+        "course_id": "1002"
+      },
+      {
+        "course_id": "1003"
+      }
+    ],
+    "token": "0.562424825955484"
+  },
+  {
+    "id": "admin_4",
+    "username": "a6",
+    "password": "a6",
+    "role": "admin",
+    "wallet": 0,
+    "purchasedCourses": [],
+    "token": null
+  },
+  {
+    "id": "admin_5",
+    "username": "a7",
+    "password": "a7",
+    "role": "admin",
+    "wallet": 0,
+    "purchasedCourses": [],
+    "token": null
+  },
+  {
+    "id": "admin_6",
+    "username": "a8",
+    "password": "a8",
+    "role": "admin",
+    "wallet": 0,
+    "purchasedCourses": [],
+    "token": null
+  },
+  {
+    "id": "admin_7",
+    "username": "a9",
+    "password": "a9",
+    "role": "admin",
+    "wallet": 0,
+    "purchasedCourses": [],
+    "token": null
+  },
+  {
+    "id": "admin_8",
+    "username": "a11",
+    "password": "a11",
+    "role": "admin",
+    "wallet": 0,
+    "purchasedCourses": [],
+    "token": null
+  },
+  {
+    "id": "admin_9",
+    "username": "a13",
+    "password": "a13",
+    "role": "admin",
+    "wallet": 0,
+    "purchasedCourses": [],
+    "token": null
+  },
+  {
+    "id": "admin_10",
+    "username": "a14",
+    "password": "a14",
+    "role": "admin",
+    "wallet": 0,
+    "purchasedCourses": [],
+    "token": null
+  },
+  {
+    "id": "user_5",
+    "username": "u10",
+    "password": "u10",
+    "role": "user",
+    "wallet": 0,
+    "purchasedCourses": [],
+    "token": null
+  },
+  {
+    "id": "user_6",
+    "username": "u7",
+    "password": "u7",
+    "role": "user",
+    "wallet": 0,
+    "purchasedCourses": [],
+    "token": null
+  },
+  {
+    "id": "user_7",
+    "username": "u8",
+    "password": "u8",
+    "role": "user",
+    "wallet": 0,
+    "purchasedCourses": [],
+    "token": null
+  },
+  {
+    "id": "admin_11",
+    "username": "u11",
+    "password": "u10",
+    "role": "admin",
+    "wallet": 0,
+    "purchasedCourses": [],
+    "token": null
+  },
+  {
+    "id": "admin_12",
+    "username": "a10",
+    "password": "a10",
+    "role": "admin",
+    "wallet": 0,
+    "purchasedCourses": [],
+    "token": null
+  },
+  {
+    "id": "admin_13",
+    "username": "a15",
+    "password": "a1",
+    "role": "admin",
+    "wallet": 0,
+    "purchasedCourses": [],
+    "token": null
+  },
+  {
+    "id": "admin_14",
+    "username": "a100",
+    "password": "10",
+    "role": "admin",
+    "wallet": 0,
+    "purchasedCourses": [],
+    "token": null
+  },
+  {
+    "id": "admin_15",
+    "username": "a22",
+    "password": "a22",
+    "role": "admin",
+    "wallet": 0,
+    "purchasedCourses": [],
+    "token": "0.12923553235783825"
+  }
+]

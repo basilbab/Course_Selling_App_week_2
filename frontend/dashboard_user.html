@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Dashboard</title>
+    <style>
+        body {
+
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f2f2f2;
+
+        }
+
+        /* Header */
+
+        .header {
+            background: #007bff;
+            padding: 25px;
+            text-align: center;
+            color: white;
+            position: relative;
+        }
+
+        .main-heading {
+            margin: 0;
+            color: white;
+        }
+
+        .profile-btn {
+            position: absolute;
+            right: 30px;
+            top: 25px;
+            padding: 10px 20px;
+            background: white;
+            color: #007bff;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        /* Main Layout */
+        .container {
+            display: flex;
+            height: calc(100vh - 90px);
+        }
+
+        /* Sidebar */
+        .sidebar {
+            width: 250px;
+            background: white;
+            padding: 20px;
+            box-shadow: 0 0 10px gray;
+        }
+
+        .menu {
+            background: #007bff;
+            color: white;
+            padding: 15px;
+            margin-bottom: 15px;
+            text-align: center;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        .menu:hover {
+            background: #0056b3;
+        }
+
+        /* Content */
+        .content {
+            flex: 1;
+            padding: 30px;
+        }
+
+        .content-box {
+            background: white;
+            min-height: 400px;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px gray;
+        }
+
+        h2 {
+            color: #007bff;
+        }
+
+        /* Inputs and Buttons */
+        input {
+            width: 250px;
+            padding: 10px;
+            border: 1px solid gray;
+            border-radius: 5px;
+        }
+
+        button {
+            padding: 10px 20px;
+            background: #007bff;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        /* Course Cards */
+
+        .course-list {
+            max-height: 400px;
+            overflow-y: auto;
+        }
+
+        .course-card {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: #f8f8f8;
+            padding: 20px;
+            margin-bottom: 15px;
+            border-radius: 10px;
+            box-shadow: 0 0 5px gray;
+
+        }
+
+        .course-info {
+            width: 70%;
+        }
+
+        .course-info h3 {
+            color: #007bff;
+        }
+
+        .course-price {
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+
+        /* Profile Popup */
+
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.5);
+        }
+
+        .modal-content {
+            background: white;
+            width: 350px;
+            padding: 25px;
+            margin: 150px auto;
+            border-radius: 10px;
+        }
+
+        .close {
+            float: right;
+            font-size: 25px;
+            cursor: pointer;
+        }
+
+
+
+        /* Success Popup */
+
+
+        .success-popup {
+            display: none;
+            position: fixed;
+            top: 30px;
+            right: 30px;
+            background: #28a745;
+            color: white;
+            padding: 15px 25px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px gray;
+        }
+    </style>
+
+
+</head>
+
+<body>
+    <!-- Header -->
+    <div class="header">
+        <h1 class="main-heading">
+            100x Super 30
+        </h1>
+        <button class="profile-btn" onclick="openProfile()">
+            Profile
+        </button>
+       
+    </div>
+    <div class="container">
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <div class="menu" onclick="loadContent('wallet')">
+                Wallet Recharge
+            </div>
+            <div class="menu" onclick="loadContent('courses')">
+                List All Courses
+            </div>
+            <div class="menu" onclick="loadContent('mycourses')">
+                My Purchased Courses
+            </div>
+        </div>
+        <!-- Center Area -->
+        <div class="content">
+            <div class="content-box" id="contentArea">
+                <h2>
+                    Welcome User
+                </h2>
+                <p>
+                    Select an option from the menu
+                </p>
+            </div>
+        </div>
+    </div>
+    <!-- Profile Modal -->
+    <div class="modal" id="profileModal">
+        <div class="modal-content" >
+            <span class="close" onclick="closeProfile()">
+                &times;
+            </span>
+            <h2>User Profile</h2>
+            <div id="profile_me"></div>
+        </div>
+    </div>
+    <!-- Success Popup -->
+    <div class="success-popup" id="successPopup">
+        Success
+    </div>
+    <script src="user_dash.js"></script>
+</body>
+
+</html>
